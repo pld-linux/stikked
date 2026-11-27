@@ -1,5 +1,42 @@
---- Stikked-0.10.0/./htdocs/themes/default/views/view/qr.php~	2016-08-16 13:10:51.000000000 +0300
-+++ Stikked-0.10.0/./htdocs/themes/default/views/view/qr.php	2016-08-16 13:11:10.406041808 +0300
+diff --git a/htdocs/themes/bootstrap/views/view/qr.php b/htdocs/themes/bootstrap/views/view/qr.php
+--- a/htdocs/themes/bootstrap/views/view/qr.php
++++ b/htdocs/themes/bootstrap/views/view/qr.php
+@@ -4,7 +4,7 @@
+  * Function list:
+  * Classes list:
+  */
+-require_once (APPPATH.'/libraries/phpqrcode/qrlib.php');
++require_once '/usr/share/php/phpqrcode/phpqrcode.php';
+ $qrurl = $url;
+ 
+ if ($snipurl != false) 
+diff --git a/htdocs/themes/default/views/view/qr.php b/htdocs/themes/default/views/view/qr.php
+--- a/htdocs/themes/default/views/view/qr.php
++++ b/htdocs/themes/default/views/view/qr.php
+@@ -4,7 +4,7 @@
+  * Function list:
+  * Classes list:
+  */
+-require_once (APPPATH.'/libraries/phpqrcode/qrlib.php');
++require_once '/usr/share/php/phpqrcode/phpqrcode.php';
+ $qrurl = $url;
+ 
+ if ($snipurl != false) 
+diff --git a/htdocs/themes/i386/views/view/qr.php b/htdocs/themes/i386/views/view/qr.php
+--- a/htdocs/themes/i386/views/view/qr.php
++++ b/htdocs/themes/i386/views/view/qr.php
+@@ -4,7 +4,7 @@
+  * Function list:
+  * Classes list:
+  */
+-require_once (APPPATH.'/libraries/phpqrcode/qrlib.php');
++require_once '/usr/share/php/phpqrcode/phpqrcode.php';
+ $qrurl = $url;
+ 
+ if ($snipurl != false) 
+diff --git a/htdocs/themes/stikkedizr/views/view/qr.php b/htdocs/themes/stikkedizr/views/view/qr.php
+--- a/htdocs/themes/stikkedizr/views/view/qr.php
++++ b/htdocs/themes/stikkedizr/views/view/qr.php
 @@ -4,7 +4,7 @@
   * Function list:
   * Classes list:

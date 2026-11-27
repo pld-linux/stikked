@@ -1,5 +1,6 @@
---- Stikked-0.10.0/./htdocs/application/libraries/Process.php~	2016-08-16 13:10:05.000000000 +0300
-+++ Stikked-0.10.0/./htdocs/application/libraries/Process.php	2016-08-16 13:10:32.597406734 +0300
+diff --git a/htdocs/application/libraries/Process.php b/htdocs/application/libraries/Process.php
+--- a/htdocs/application/libraries/Process.php
++++ b/htdocs/application/libraries/Process.php
 @@ -9,7 +9,7 @@
  *
  */

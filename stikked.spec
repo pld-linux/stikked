@@ -10,12 +10,12 @@
 %define		php_min_version 5.2.4
 Summary:	Stikked is an Open-Source PHP Pastebin
 Name:		stikked
-Version:	0.11.0
-Release:	2
+Version:	0.14.0
+Release:	1
 License:	CC0
 Group:		Applications/WWW
 Source0:	https://github.com/claudehohl/Stikked/archive/%{version}/%{name}-%{version}.tar.gz
-# Source0-md5:	fecd7a4d70633e43fde728bfd6226066
+# Source0-md5:	6159caf48295dc19c77edb9e178d2c05
 Source1:	apache.conf
 Source2:	lighttpd.conf
 Patch0:		config.patch
